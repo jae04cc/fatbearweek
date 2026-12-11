@@ -33,7 +33,7 @@
     "@types/react-dom": "^19.3.0",
     "autoprefixer": "^10.0.1",
     "drizzle-kit": "^0.31.11",
-    "eslint": "^9.39.5",
+    "eslint": "^10.16.0",
     "eslint-config-next": "^15.5.29",
     "postcss": "^8",
     "tailwindcss": "^3.3.0",
